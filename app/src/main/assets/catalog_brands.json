@@ -1,0 +1,159 @@
+[
+  {
+    "id": "local_ceramic",
+    "title": "السيراميك المحلي",
+    "subtitle": "أبرز مصانع السيراميك والبورسلين في مصر",
+    "icon": "grid",
+    "brands": [
+      {
+        "name": "الجوهرة",
+        "en": "Al-Gawhara",
+        "domain": "gawharaceramic.com"
+      },
+      {
+        "name": "كليوباترا",
+        "en": "Cleopatra",
+        "domain": "cleopatraceramic.com"
+      },
+      {
+        "name": "بلاتينو",
+        "en": "Platino",
+        "domain": "platinoceramic.com"
+      },
+      {
+        "name": "آرت",
+        "en": "Art Ceramic",
+        "domain": "artceramic.com"
+      },
+      {
+        "name": "إينوفا",
+        "en": "Innova",
+        "domain": "innovaceramic.com"
+      },
+      {
+        "name": "ريماس",
+        "en": "Rimas",
+        "domain": "rimasceramic.com"
+      },
+      {
+        "name": "بريما",
+        "en": "Prima",
+        "domain": "primaceramic.com"
+      }
+    ]
+  },
+  {
+    "id": "sanitary_ware",
+    "title": "الأدوات الصحية",
+    "subtitle": "أحواض، مراحيض، ومستلزمات الحمام",
+    "icon": "wash",
+    "brands": [
+      {
+        "name": "إيديال ستاندرد",
+        "en": "Ideal Standard",
+        "domain": "idealstandard.eg"
+      },
+      {
+        "name": "ديورافيت",
+        "en": "Duravit",
+        "domain": "duravit.com.eg"
+      },
+      {
+        "name": "روكا",
+        "en": "Roca",
+        "domain": "roca.com"
+      },
+      {
+        "name": "فيلروي آند بوخ",
+        "en": "Villeroy & Boch",
+        "domain": "villeroy-boch.com"
+      },
+      {
+        "name": "سان بيور",
+        "en": "Sanpure",
+        "domain": "sanpure-eg.com"
+      }
+    ]
+  },
+  {
+    "id": "mixers",
+    "title": "الخلاطات",
+    "subtitle": "خلاطات الحمام والمطبخ وأنظمة الدش",
+    "icon": "faucet",
+    "brands": [
+      {
+        "name": "جروهي",
+        "en": "Grohe",
+        "domain": "grohe.com"
+      },
+      {
+        "name": "كلودي",
+        "en": "Kludi",
+        "domain": "kludi.com"
+      },
+      {
+        "name": "كلودي راك",
+        "en": "Kludi RAK",
+        "domain": "kludirak.com"
+      },
+      {
+        "name": "إيديال ستاندرد",
+        "en": "Ideal Standard",
+        "domain": "idealstandard.eg"
+      },
+      {
+        "name": "ديورافيت",
+        "en": "Duravit",
+        "domain": "duravit.com.eg"
+      },
+      {
+        "name": "جواد",
+        "en": "Gawad",
+        "domain": "gawadmixers.com"
+      },
+      {
+        "name": "سار ديزاين",
+        "en": "Sar Design",
+        "domain": "sardesign-eg.com"
+      },
+      {
+        "name": "ماير",
+        "en": "Maier",
+        "domain": "maier-sanitary.com"
+      },
+      {
+        "name": "كليفر",
+        "en": "Clever",
+        "domain": "griferiaclever.com"
+      },
+      {
+        "name": "روكا",
+        "en": "Roca",
+        "domain": "roca.com"
+      }
+    ]
+  },
+  {
+    "id": "bathtubs",
+    "title": "البانيوهات",
+    "subtitle": "بانيوهات أكريليك، كابينات، وحلول الاستحمام",
+    "icon": "bathtub",
+    "brands": [
+      {
+        "name": "ديورافيت / سان أكريليك",
+        "en": "المصنع الداخلي لديورافيت",
+        "domain": "duravit.com.eg"
+      },
+      {
+        "name": "سان بيور",
+        "en": "Sanpure",
+        "domain": "sanpure-eg.com"
+      },
+      {
+        "name": "إيديال ستاندرد",
+        "en": "Ideal Standard",
+        "domain": "idealstandard.eg"
+      }
+    ]
+  }
+]
